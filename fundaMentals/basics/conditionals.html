@@ -1,0 +1,147 @@
+<Script>
+    //booleans
+    function booolean() {
+        return False
+    }
+    //if else
+    function trueorFalse(bool) {
+        if (bool) {
+            return "its a true";
+        }
+        return "NO its not"
+    }
+
+    console.log(trueorFalse(false))
+
+    // comparitive operators 
+    function testEqual(val) {
+        if (val == 12) {
+            return "EEEQUAL";
+        }
+        return "Not EQUAL"
+    }
+
+    console.log(testEqual(12));
+    console.log(testEqual(10));
+
+    ///// strict equality operator ===
+    //// 3 ==='3' False 
+    ///// 3!=='3' True
+
+    function compare(a, b) {
+        if (a < b) {
+            return a + " less than " + b;
+        }
+        return b + " less than " + a;
+    }
+    console.log(compare(10, 3));
+    console.log(compare(3, 10));
+    //// >= , <=, && for AND , || for or 
+    /// else , else if 
+
+
+
+    /// 
+    function sizeOfNum(num) {
+        if (num < 5) {
+            return " Tiny "
+        } else if (num < 10) {
+            return "Small"
+        } else if (num < 15) {
+            return "Medium"
+        } else if (num < 20) {
+            return "Large"
+        } else if (num >= 20) {
+            return "Huge"
+        }
+
+    }
+
+    console.log(sizeOfNum(90));
+    console.log(sizeOfNum(11));
+
+    /////////////////////golf Code
+
+    var names = ['hole in one', ' EAGLE', 'BIRDIE', 'PAR', 'Bogey', 'Double Bogey', 'GO HOME'];
+
+    function golfScore(par, strokes) {
+        if (strokes == 1) {
+            return names[0];
+        } else if (strokes <= par - 2) {
+            return names[1]
+        } else if (strokes == par - 1) {
+            return names[2]
+        } else if (strokes == par) {
+            return names[3]
+        } else if (strokes == par + 1) {
+            return names[4]
+        } else if (strokes == par + 2) {
+            return names[5]
+        } else if (strokes >= par + 3) {
+            return names[6]
+        }
+    }
+
+    console.log(golfScore(5, 4));
+    ////////////switch 
+
+    function caseInSwitch(val) {
+        var answer = ''
+        switch (val) {
+            case 1:
+                answer = 'alpha'
+                break;
+            case 2:
+                answer = 'beta'
+                break;
+            case 3:
+                answer = 'gamma'
+                break;
+
+            default:
+                answer = 'stuff'
+                break;
+        }
+
+
+
+        return answer
+    }
+    console.log(caseInSwitch(5));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    ;
+</Script>

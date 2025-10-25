@@ -1,0 +1,89 @@
+<script>
+    var ourArray = ["JOHN ", 45678];
+    var myArray = ["sbajasgdfdagfl", 1, 567890];
+    console.log(myArray)
+    console.log(ourArray)
+
+    // accessing 
+    var myArray = [50, 670, 70];
+    console.log(myArray);
+    var myData = myArray[0];
+    console.log(myData);
+    myArray[0] = 678
+    console.log(myArray);
+
+    /// nested arrays
+
+    var multiArray = [
+        [1, 2, 3],
+        [3, 2, 4], 65
+    ]
+    console.log(multiArray[0][2])
+
+
+
+
+
+    //// push function
+    multiArray.push(["kkk", "jjjj"])
+    console.log(multiArray)
+
+    /// pop function
+    multiArray.pop(["kkk", "jjjj"])
+    console.log(multiArray)
+
+    /// shift function /// removes first element 
+    console.log(multiArray.shift())
+    console.log(multiArray)
+
+    //// adds element to the front 
+
+    console.log(multiArray.unshift("JOHNATHAN"));
+
+    var mylist = [
+        ["cat", 3],
+        ['dog', 4],
+        ['cow', 3],
+        ['donkey', 1]
+    ]
+
+    // queue cue 
+
+    function nextLine(Arr, item) {
+
+        Arr.push(item) // added a element at last 
+        return Arr.shift();
+
+    }
+
+    var testArray = [1, 2, 3, 4, 5];
+
+    console.log("Before:" + JSON.stringify(testArray));
+    console.log("Removed asshole : " + nextLine(testArray, 6));
+    console.log("After :" + JSON.stringify(testArray))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    ;
+</script>

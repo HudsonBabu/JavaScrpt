@@ -1,0 +1,110 @@
+<script>
+    function wordBlanks(myNoun, myAdjective, myVerb, myAdverb) {
+        var result = "";
+        //result += "The "+myAdjective + myNoun + myVerb+ "to the store "+ myAdverb;
+        result += "The " + myAdjective + " " + myNoun + " " + myVerb + " " + "to the store " + " " + myAdverb;
+        return result;
+    }
+    console.log(wordBlanks("dog ", "big ", "ran ", "quickly "));
+    console.log(wordBlanks("bike", 'small', 'flew', 'slowly'));
+
+
+
+
+
+
+    // global and local scope 
+    function myLocalScope() {
+
+
+        var myVar = 5;
+        console.log(myVar);
+
+    }
+    myLocalScope()
+
+
+    //local variable takes precendence over theglobal variable
+    var wear = 'TEE shirt'
+    console.log(wear);
+
+    function myOutfit() {
+        var wear = 'Formal shirt';
+        return wear;
+
+    }
+    console.log(wear);
+    console.log(myOutfit());
+    /*function.html: 33 TEE shirt
+
+    function.html: 40 TEE shirt
+
+    function.html: 41 Formal shirt*/
+
+
+
+
+    ///Arguments
+    function minusSeven(num) {
+        return num - 7;
+    }
+    console.log(minusSeven(10));
+
+    function timesfive(params) {
+        return params * 5
+    }
+    console.log(timesfive(5))
+
+
+
+    // undefined concept
+    var sum = 0
+
+    function addThree() {
+
+        sum = sum + 3;
+    }
+    console.log(addThree())
+
+
+    //assigning value to a returned value of a function 
+
+    var changed = 0;
+
+    function change(num) {
+        return (num + 5) / 3;
+    }
+
+    changed = change(10);
+    console.log(changed);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    ;
+</script>
